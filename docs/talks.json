@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T23:45+08:00",
+ "updated_at": "2026-12-09T23:57+08:00",
  "sources": [
   {
    "dept": "cs",
@@ -31,25 +31,6 @@
    "abstract": "This session provides a practical introduction to modern GPU systems and CUDA skills required for high-performance development. It covers emerging trends, CUDA compilation and debugging, the Nsight toolchain, optimization fundamentals, and a hands-on profiling walkthrough.",
    "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
    "attempts": 0
-  },
-  {
-   "id": "cs-319956",
-   "dept": "cs",
-   "url": "https://dcs.site.nthu.edu.tw/p/406-1174-319956,r67.php",
-   "list_title": "12/16 (三) 從O-RAN到AI-RAN：打造智慧網路管理平台的技術演進之路 主講人: 湯曜任資深技術經理",
-   "posted": "2026-12-03",
-   "poster": "https://dcs.site.nthu.edu.tw/var/file/174/1174/pictures/492/m/mczh-tw1280x800_large59225_261319382571.png",
-   "is_talk": true,
-   "end": "",
-   "title": "從O-RAN到AI-RAN：打造智慧網路管理平台的技術演進之路",
-   "start": "2026-12-16",
-   "location": "",
-   "speaker": "湯曜任資深技術經理",
-   "affiliation": "",
-   "background": "",
-   "abstract": "",
-   "parsed_by": "rules",
-   "attempts": 1
   },
   {
    "id": "cs-320270",
@@ -88,6 +69,25 @@
    "abstract": "Hybrid Skins are emerging conformable interfaces that integrate technological functions with social and cultural perspectives, merging traditional crafts with miniaturized robotics and materials. This seminar explores recent work from the Hybrid Body Lab in designing Hybrid Skins through textile robotics, bio-fluid sensing, modular flexible electronics, and sustainable biological materials.",
    "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
    "attempts": 0
+  },
+  {
+   "id": "cs-319956",
+   "dept": "cs",
+   "url": "https://dcs.site.nthu.edu.tw/p/406-1174-319956,r67.php",
+   "list_title": "12/16 (三) 從O-RAN到AI-RAN：打造智慧網路管理平台的技術演進之路 主講人: 湯曜任資深技術經理",
+   "posted": "2026-12-03",
+   "poster": "https://dcs.site.nthu.edu.tw/var/file/174/1174/pictures/492/m/mczh-tw1280x800_large59225_261319382571.png",
+   "is_talk": true,
+   "end": "15:00",
+   "title": "從O-RAN到AI-RAN：打造智慧網路管理平台的技術演進之路",
+   "start": "2026-12-16 13:30",
+   "location": "炯朗館B1室",
+   "speaker": "湯曜任",
+   "affiliation": "資深技術經理，工研院通所智慧網通應用系統組",
+   "background": "湯曜任現任工研院通所智慧網通應用系統組資深技術經理，持有國立清華大學資訊工程博士學位，專精於無線行動網路創新技術研發。他曾帶領團隊完成全台第一個O-RAN網路管理系統Athena Orchestrator，並獲得多項國際指標性大獎肯定。",
+   "abstract": "本演講將分享從O-RAN演進至AI-RAN的網路管理技術歷程，涵蓋Planner、SMO/RIC及Intent-based Networking等核心技術，並探討AI Agent與AI-RAN的最新發展。最後亦將介紹工研院6G實驗網的建置成果與開放合作機制。",
+   "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
+   "attempts": 1
   },
   {
    "id": "cs-319957",
