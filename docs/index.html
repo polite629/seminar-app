@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>清大演講</title>
+<meta name="description" content="清大資工、資應演講公告整理">
+<meta name="theme-color" content="#5b2a5e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17141a" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="清大演講">
+<style>
+  :root {
+    --bg: #f6f4f7; --surface: #fff; --text: #1d1a20; --muted: #6b6470; --line: #e6e1e8;
+    --accent: #5b2a5e; --accent-soft: #f1e8f2;
+    --cs: #6b2d70; --cs-bg: #f3e9f4; --isa: #0f6b63; --isa-bg: #e3f2f0; --other: #555; --other-bg: #eee;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121014; --surface: #1c1920; --text: #ece8ef; --muted: #a39ca8; --line: #2e2933;
+      --accent: #d7a6dc; --accent-soft: #2c2230;
+      --cs: #e2b4e6; --cs-bg: #35233a; --isa: #8fd9cf; --isa-bg: #183330; --other: #ccc; --other-bg: #2a2a2a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  header {
+    position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    padding: calc(env(safe-area-inset-top) + 12px) 16px 10px; border-bottom: 1px solid var(--line);
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  h1 { font-size: 22px; margin: 0; letter-spacing: .02em; }
+  #updated { font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .bar { display: flex; gap: 8px; margin-top: 10px; overflow-x: auto; scrollbar-width: none; align-items: center; }
+  .bar::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: none; border: 1px solid var(--line); background: var(--surface); color: var(--text);
+    border-radius: 999px; padding: 6px 14px; font: inherit; font-size: 14px; cursor: pointer;
+  }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+  .chip .n { opacity: .7; margin-left: 4px; font-size: 12px; }
+  main { padding: 8px 16px 40px; }
+  .day {
+    font-size: 13px; font-weight: 600; color: var(--muted); margin: 20px 4px 8px;
+    display: flex; gap: 8px; align-items: center;
+  }
+  .day .rel { color: var(--accent); }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 14px 16px; margin-bottom: 10px;
+  }
+  .meta { display: flex; gap: 8px; align-items: center; font-size: 13px; color: var(--muted); }
+  .time { font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
+  .badge { font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 6px; background: var(--other-bg); color: var(--other); }
+  .badge.cs { background: var(--cs-bg); color: var(--cs); }
+  .badge.isa { background: var(--isa-bg); color: var(--isa); }
+  .title { font-size: 17px; font-weight: 650; line-height: 1.4; margin: 6px 0 8px; overflow-wrap: anywhere; }
+  dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; font-size: 14px; }
+  dt { color: var(--muted); }
+  dd { margin: 0; overflow-wrap: anywhere; }
+  dd .aff { color: var(--muted); }
+  details { margin-top: 8px; font-size: 14px; }
+  summary { cursor: pointer; color: var(--muted); list-style: none; display: inline-flex; gap: 4px; align-items: center; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "▸"; font-size: 11px; transition: transform .15s; }
+  details[open] summary::before { transform: rotate(90deg); }
+  details p { margin: 6px 0 0; color: var(--text); }
+  .actions { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  .btn {
+    font-size: 13px; text-decoration: none; color: var(--accent); background: var(--accent-soft);
+    border-radius: 8px; padding: 6px 12px; font-weight: 600;
+  }
+  .empty, .error { text-align: center; color: var(--muted); padding: 48px 16px; }
+  .note { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  footer { text-align: center; font-size: 12px; color: var(--muted); padding: 0 16px 32px; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <h1>清大演講</h1>
+      <span id="updated"></span>
+    </div>
+    <div class="bar" id="filters" role="toolbar" aria-label="系所篩選"></div>
+  </div>
+</header>
+<main class="wrap" id="list" aria-live="polite"><div class="empty">載入中…</div></main>
+<footer class="wrap" id="sources"></footer>
+
+<script>
+const TZ = "Asia/Taipei";
+const WEEK = ["日", "一", "二", "三", "四", "五", "六"];
+const DEFAULT_MINUTES = 120;
+const state = { data: null, dept: localStorage.getItem("dept") || "all" };
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const pad = n => String(n).padStart(2, "0");
+
+// Today's date in Taipei as YYYY-MM-DD
+function taipeiToday(offsetDays = 0) {
+  const d = new Date(Date.now() + 8 * 3600e3 + offsetDays * 86400e3);
+  return `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(d.getUTCDate())}`;
+}
+// "YYYY-MM-DD HH:mm" (Taipei) -> Date
+const toDate = (day, hm) => new Date(`${day}T${hm || "00:00"}:00+08:00`);
+
+function timing(t) {
+  const [day, hm] = (t.start || "").split(" ");
+  if (!day) return { day: null, hm: null, endAt: null };
+  let endAt;
+  if (!hm) endAt = toDate(day, "23:59");
+  else if (t.end && t.end > hm) endAt = toDate(day, t.end);
+  else endAt = new Date(toDate(day, hm).getTime() + DEFAULT_MINUTES * 60e3);
+  return { day, hm, endAt };
+}
+
+function dayLabel(day) {
+  const [y, m, d] = day.split("-").map(Number);
+  const wd = WEEK[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+  const rel = day === taipeiToday() ? "今天" : day === taipeiToday(1) ? "明天" : day === taipeiToday(-1) ? "昨天" : "";
+  const thisYear = y === Number(taipeiToday().slice(0, 4));
+  return { text: `${thisYear ? "" : y + "/"}${m}/${d} 週${wd}`, rel };
+}
+
+// Google Calendar "add event" link, times in Asia/Taipei
+function gcalUrl(t, name) {
+  const { day, hm } = timing(t);
+  if (!day) return null;
+  const compact = s => s.replace(/[-:]/g, "");
+  let dates;
+  if (!hm) {
+    const next = new Date(Date.UTC(...day.split("-").map((v, i) => i === 1 ? v - 1 : +v)) + 86400e3);
+    dates = `${compact(day)}/${next.getUTCFullYear()}${pad(next.getUTCMonth() + 1)}${pad(next.getUTCDate())}`;
+  } else {
+    let endHm = t.end && t.end > hm ? t.end : null;
+    let endDay = day;
+    if (!endHm) {
+      const e = new Date(toDate(day, hm).getTime() + DEFAULT_MINUTES * 60e3 + 8 * 3600e3);
+      endDay = `${e.getUTCFullYear()}-${pad(e.getUTCMonth() + 1)}-${pad(e.getUTCDate())}`;
+      endHm = `${pad(e.getUTCHours())}:${pad(e.getUTCMinutes())}`;
+    }
+    dates = `${compact(day)}T${compact(hm)}00/${compact(endDay)}T${compact(endHm)}00`;
+  }
+  const details = [
+    t.speaker && `講者：${t.speaker}${t.affiliation ? `（${t.affiliation}）` : ""}`,
+    t.abstract && `\n${t.abstract}`,
+    `\n${name} 公告：${t.url}`,
+  ].filter(Boolean).join("\n");
+  const q = new URLSearchParams({ action: "TEMPLATE", text: t.title || t.list_title, dates, ctz: TZ, details, location: t.location || "" });
+  return `https://calendar.google.com/calendar/render?${q}`;
+}
+
+function card(t, names) {
+  const { hm } = timing(t);
+  const name = names[t.dept] || t.dept;
+  const cal = gcalUrl(t, name);
+  const timeText = hm ? `${hm}${t.end && t.end > hm ? `–${t.end}` : ""}` : (t.poster ? "時間見海報" : "時間見公告");
+  const location = t.location || (t.poster ? "見海報" : "");
+  return `
+  <article class="card">
+    <div class="meta"><span class="time">${esc(timeText)}</span><span class="badge ${esc(t.dept)}">${esc(name)}</span></div>
+    <div class="title">${esc(t.title || t.list_title)}</div>
+    <dl>
+      ${t.speaker ? `<dt>講者</dt><dd>${esc(t.speaker)}${t.affiliation ? ` <span class="aff">· ${esc(t.affiliation)}</span>` : ""}</dd>` : ""}
+      ${location ? `<dt>地點</dt><dd>${esc(location)}</dd>` : ""}
+    </dl>
+    ${t.background ? `<details><summary>講者背景</summary><p>${esc(t.background)}</p></details>` : ""}
+    ${t.abstract ? `<details><summary>演講摘要</summary><p>${esc(t.abstract)}</p></details>` : ""}
+    <div class="actions">
+      <a class="btn" href="${esc(t.url)}" target="_blank" rel="noopener">原公告</a>
+      ${t.poster ? `<a class="btn" href="${esc(t.poster)}" target="_blank" rel="noopener">海報</a>` : ""}
+      ${cal ? `<a class="btn" href="${esc(cal)}" target="_blank" rel="noopener">加入行事曆</a>` : ""}
+    </div>
+  </article>`;
+}
+
+function render() {
+  const { data } = state;
+  const names = Object.fromEntries(data.sources.map(s => [s.dept, s.name]));
+  const now = new Date();
+  const talks = data.talks.filter(t => t.is_talk !== false);
+  const isPast = t => { const { endAt } = timing(t); return endAt ? endAt < now : false; };
+  const upcoming = talks.filter(t => !isPast(t));
+
+  // filter chips (counts = upcoming talks)
+  const depts = data.sources.map(s => s.dept);
+  if (state.dept !== "all" && !depts.includes(state.dept)) state.dept = "all";
+  const count = d => upcoming.filter(t => d === "all" || t.dept === d).length;
+  document.getElementById("filters").innerHTML =
+    ["all", ...depts].map(d => `<button class="chip" data-dept="${esc(d)}" aria-pressed="${state.dept === d}">${d === "all" ? "全部" : esc(names[d])}<span class="n">${count(d)}</span></button>`).join("");
+
+  const pick = t => state.dept === "all" || t.dept === state.dept;
+  const sortKey = t => t.start || "9999";
+  let rows = upcoming.filter(pick).sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
+
+  const section = list => {
+    let html = "", lastDay;
+    for (const t of list) {
+      const day = timing(t).day || "未定";
+      if (day !== lastDay) {
+        const l = day === "未定" ? { text: "日期未定", rel: "" } : dayLabel(day);
+        html += `<div class="day">${l.rel ? `<span class="rel">${l.rel}</span>` : ""}<span>${esc(l.text)}</span></div>`;
+        lastDay = day;
+      }
+      html += card(t, names);
+    }
+    return html;
+  };
+
+  const html = rows.length ? section(rows) : `<div class="empty">近期沒有演講公告</div>`;
+  document.getElementById("list").innerHTML = html;
+
+  document.getElementById("sources").innerHTML = "資料來源：" + data.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}演講公告</a>`).join("、");
+}
+
+function showUpdated(iso) {
+  if (!iso) return;
+  const d = new Date(iso);
+  const fmt = new Intl.DateTimeFormat("zh-TW", { timeZone: TZ, month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", hour12: false });
+  document.getElementById("updated").textContent = `更新於 ${fmt.format(d)}`;
+}
+
+document.addEventListener("click", e => {
+  const chip = e.target.closest(".chip");
+  if (!chip) return;
+  state.dept = chip.dataset.dept;
+  localStorage.setItem("dept", state.dept);
+  render();
+});
+// Re-render when the app comes back to the foreground so talks that just ended drop off
+document.addEventListener("visibilitychange", () => { if (!document.hidden && state.data) render(); });
+
+fetch("talks.json", { cache: "no-cache" })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(data => { state.data = data; showUpdated(data.updated_at); render(); })
+  .catch(err => {
+    document.getElementById("list").innerHTML = `<div class="error">讀取資料失敗（${esc(err.message)}）<div class="note">離線時會顯示上次快取的資料</div></div>`;
+  });
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>

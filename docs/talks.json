@@ -1,0 +1,112 @@
+{
+ "updated_at": "2026-12-09T23:45+08:00",
+ "sources": [
+  {
+   "dept": "cs",
+   "name": "資工系",
+   "url": "https://dcs.site.nthu.edu.tw/p/403-1174-67-1.php"
+  },
+  {
+   "dept": "isa",
+   "name": "資應所",
+   "url": "https://isa.site.nthu.edu.tw/p/403-1182-2619-1.php"
+  }
+ ],
+ "talks": [
+  {
+   "id": "cs-319794",
+   "dept": "cs",
+   "url": "https://dcs.site.nthu.edu.tw/p/406-1174-319794,r67.php",
+   "list_title": "12/14 (一) Advanced Topics on High Performance Computing: Emerging Trends, CUDA Optimization, and Profiling in Practice 主講人:孫偉芳 (NVIDIA)",
+   "posted": "2026-12-02",
+   "poster": "https://dcs.site.nthu.edu.tw/var/file/174/1174/img/20261214.png",
+   "is_talk": true,
+   "end": "",
+   "title": "Advanced Topics on High Performance Computing: Emerging Trends, CUDA Optimization, and Profiling in Practice",
+   "start": "2026-12-14 15:30",
+   "location": "劉炯朗館 131",
+   "speaker": "孫偉芳",
+   "affiliation": "Solution Architect at NVIDIA AI Technology Center (NVAITC)",
+   "background": "Wei-Fang (Johnson) Sun is currently a Solution Architect at NVIDIA AI Technology Center (NVAITC), where his main research areas include Reinforcement Learning, Generative Modeling, and Robotics applications and research.",
+   "abstract": "This session provides a practical introduction to modern GPU systems and CUDA skills required for high-performance development. It covers emerging trends, CUDA compilation and debugging, the Nsight toolchain, optimization fundamentals, and a hands-on profiling walkthrough.",
+   "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
+   "attempts": 0
+  },
+  {
+   "id": "cs-319956",
+   "dept": "cs",
+   "url": "https://dcs.site.nthu.edu.tw/p/406-1174-319956,r67.php",
+   "list_title": "12/16 (三) 從O-RAN到AI-RAN：打造智慧網路管理平台的技術演進之路 主講人: 湯曜任資深技術經理",
+   "posted": "2026-12-03",
+   "poster": "https://dcs.site.nthu.edu.tw/var/file/174/1174/pictures/492/m/mczh-tw1280x800_large59225_261319382571.png",
+   "is_talk": true,
+   "end": "",
+   "title": "從O-RAN到AI-RAN：打造智慧網路管理平台的技術演進之路",
+   "start": "2026-12-16",
+   "location": "",
+   "speaker": "湯曜任資深技術經理",
+   "affiliation": "",
+   "background": "",
+   "abstract": "",
+   "parsed_by": "rules",
+   "attempts": 1
+  },
+  {
+   "id": "cs-320270",
+   "dept": "cs",
+   "url": "https://dcs.site.nthu.edu.tw/p/406-1174-320270,r67.php",
+   "list_title": "12/16 (三) From 3D Vision to Spatial Intelligence: What Comes Next, and What It Takes, Dr. Chia-Ming Cheng (Senior Manager of Computing and AI Technology Group at MediaTek)",
+   "posted": "2026-12-07",
+   "poster": "https://dcs.site.nthu.edu.tw/var/file/174/1174/img/20261216_page-0001.jpg",
+   "is_talk": true,
+   "end": "12:00",
+   "title": "From 3D Vision to Spatial Intelligence: What Comes Next, and What It Takes",
+   "start": "2026-12-16 10:10",
+   "location": "台達108教室",
+   "speaker": "Dr. Chia-Ming Cheng",
+   "affiliation": "Senior Manager of Computing and AI Technology Group at MediaTek",
+   "background": "Chia-Ming Cheng is a Senior Manager in the Computing and Artificial Intelligence Technology Group at MediaTek, leading technology planning for AI applications. He holds an M.S. and Ph.D. in Computer Science from National Tsing Hua University, with research focusing on computer vision, machine learning, and spatial intelligence.",
+   "abstract": "3D vision research has evolved from measurement and learning problems to spatial state and embodied agents. This talk traces that evolution and asks what it takes to get there regarding compute platforms and business opportunities.",
+   "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
+   "attempts": 0
+  },
+  {
+   "id": "isa-316811",
+   "dept": "isa",
+   "url": "https://isa.site.nthu.edu.tw/p/406-1182-316811,r2619.php",
+   "list_title": "[2026-Dec-16]Designing Hybrid Skins",
+   "posted": null,
+   "poster": null,
+   "is_talk": true,
+   "end": "11:30",
+   "title": "Designing Hybrid Skins",
+   "start": "2026-12-16 10:30",
+   "location": "Delta 525",
+   "speaker": "Cindy Hsin-Liu Kao",
+   "affiliation": "Associate Professor, Cornell University & Carl and Lily Pforzheimer Foundation Fellow 26-27, Harvard Radcliffe Institute",
+   "background": "Dr. Cindy Hsin-Liu Kao is a computer scientist, interdisciplinary designer, and Associate Professor at Cornell University, where she founded and directs the Hybrid Body Lab. She is also the 2026-2027 Carl and Lily Pforzheimer Foundation Fellow at Harvard Radcliffe Institute, and her research centers on Hybrid Skins—culturally inspired, conformable wearable interfaces merging traditional crafts with miniaturized technology.",
+   "abstract": "Hybrid Skins are emerging conformable interfaces that integrate technological functions with social and cultural perspectives, merging traditional crafts with miniaturized robotics and materials. This seminar explores recent work from the Hybrid Body Lab in designing Hybrid Skins through textile robotics, bio-fluid sensing, modular flexible electronics, and sustainable biological materials.",
+   "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
+   "attempts": 0
+  },
+  {
+   "id": "cs-319957",
+   "dept": "cs",
+   "url": "https://dcs.site.nthu.edu.tw/p/406-1174-319957,r67.php",
+   "list_title": "12/17 (四) Beyond the Model: A System Perspective on Modern AI 主講人: Kuan-Chieh Hsu",
+   "posted": "2026-12-03",
+   "poster": "https://dcs.site.nthu.edu.tw/var/file/174/1174/pictures/239/m/mczh-tw1280x800_large59226_398428182611.png",
+   "is_talk": true,
+   "end": "",
+   "title": "Beyond the Model: A System Perspective on Modern AI",
+   "start": "2026-12-17 10:30",
+   "location": "台達614會議室",
+   "speaker": "Kuan-Chieh Hsu",
+   "affiliation": "Research Staff at Brookhaven National Laboratory (BNL)",
+   "background": "Kuan-Chieh Hsu is a Research Staff at Brookhaven National Laboratory (BNL), specializing in high-performance computing, performance modeling, and simulation. He received his Ph.D. in Computer Science and Engineering from the University of California, Riverside, in 2024, and his M.S. and B.S. degrees in Electrical Engineering from National Cheng Kung University (NCKU).",
+   "abstract": "Recent advances in artificial intelligence (AI) are reshaping computing and creating new opportunities across science and engineering. This talk explores AI from a computer systems perspective, highlighting the interplay between AI models, hardware, software, and advanced computing technologies.",
+   "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
+   "attempts": 0
+  }
+ ]
+}
