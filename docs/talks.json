@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T23:57+08:00",
+ "updated_at": "2026-12-11T19:13+08:00",
  "sources": [
   {
    "dept": "cs",
@@ -67,6 +67,25 @@
    "affiliation": "Associate Professor, Cornell University & Carl and Lily Pforzheimer Foundation Fellow 26-27, Harvard Radcliffe Institute",
    "background": "Dr. Cindy Hsin-Liu Kao is a computer scientist, interdisciplinary designer, and Associate Professor at Cornell University, where she founded and directs the Hybrid Body Lab. She is also the 2026-2027 Carl and Lily Pforzheimer Foundation Fellow at Harvard Radcliffe Institute, and her research centers on Hybrid Skins—culturally inspired, conformable wearable interfaces merging traditional crafts with miniaturized technology.",
    "abstract": "Hybrid Skins are emerging conformable interfaces that integrate technological functions with social and cultural perspectives, merging traditional crafts with miniaturized robotics and materials. This seminar explores recent work from the Hybrid Body Lab in designing Hybrid Skins through textile robotics, bio-fluid sensing, modular flexible electronics, and sustainable biological materials.",
+   "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
+   "attempts": 0
+  },
+  {
+   "id": "isa-320752",
+   "dept": "isa",
+   "url": "https://isa.site.nthu.edu.tw/p/406-1182-320752,r2619.php",
+   "list_title": "[2026-Dec-16] Cybersecurity & Regenerative Medicine: Hard work alone has a ceiling; collective effort builds lasting wealth",
+   "posted": null,
+   "poster": null,
+   "is_talk": true,
+   "end": "15:00",
+   "title": "Cybersecurity & Regenerative Medicine: Hard work alone has a ceiling; collective effort builds lasting wealth",
+   "start": "2026-12-16 13:20",
+   "location": "Delta 103",
+   "speaker": "趙姿婷",
+   "affiliation": "",
+   "background": "",
+   "abstract": "Cybersecurity protects digital networks while regenerative medicine repairs biological systems; both safeguard complex systems against threats, aging, and chaos. The talk explores a 150-year horizon for wealth, health, and holistic well-being, discussing how to achieve longevity and prosperity.",
    "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
    "attempts": 0
   },
