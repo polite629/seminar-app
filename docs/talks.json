@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T19:13+08:00",
+ "updated_at": "2026-12-14T17:45+08:00",
  "sources": [
   {
    "dept": "cs",
@@ -13,25 +13,6 @@
   }
  ],
  "talks": [
-  {
-   "id": "cs-319794",
-   "dept": "cs",
-   "url": "https://dcs.site.nthu.edu.tw/p/406-1174-319794,r67.php",
-   "list_title": "12/14 (一) Advanced Topics on High Performance Computing: Emerging Trends, CUDA Optimization, and Profiling in Practice 主講人:孫偉芳 (NVIDIA)",
-   "posted": "2026-12-02",
-   "poster": "https://dcs.site.nthu.edu.tw/var/file/174/1174/img/20261214.png",
-   "is_talk": true,
-   "end": "",
-   "title": "Advanced Topics on High Performance Computing: Emerging Trends, CUDA Optimization, and Profiling in Practice",
-   "start": "2026-12-14 15:30",
-   "location": "劉炯朗館 131",
-   "speaker": "孫偉芳",
-   "affiliation": "Solution Architect at NVIDIA AI Technology Center (NVAITC)",
-   "background": "Wei-Fang (Johnson) Sun is currently a Solution Architect at NVIDIA AI Technology Center (NVAITC), where his main research areas include Reinforcement Learning, Generative Modeling, and Robotics applications and research.",
-   "abstract": "This session provides a practical introduction to modern GPU systems and CUDA skills required for high-performance development. It covers emerging trends, CUDA compilation and debugging, the Nsight toolchain, optimization fundamentals, and a hands-on profiling walkthrough.",
-   "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
-   "attempts": 0
-  },
   {
    "id": "cs-320270",
    "dept": "cs",
