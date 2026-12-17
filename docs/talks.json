@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T17:39+08:00",
+ "updated_at": "2026-12-17T19:27+08:00",
  "sources": [
   {
    "dept": "cs",
@@ -13,25 +13,6 @@
   }
  ],
  "talks": [
-  {
-   "id": "cs-319957",
-   "dept": "cs",
-   "url": "https://dcs.site.nthu.edu.tw/p/406-1174-319957,r67.php",
-   "list_title": "12/17 (四) Beyond the Model: A System Perspective on Modern AI 主講人: Kuan-Chieh Hsu",
-   "posted": "2026-12-03",
-   "poster": "https://dcs.site.nthu.edu.tw/var/file/174/1174/pictures/239/m/mczh-tw1280x800_large59226_398428182611.png",
-   "is_talk": true,
-   "end": "",
-   "title": "Beyond the Model: A System Perspective on Modern AI",
-   "start": "2026-12-17 10:30",
-   "location": "台達614會議室",
-   "speaker": "Kuan-Chieh Hsu",
-   "affiliation": "Research Staff at Brookhaven National Laboratory (BNL)",
-   "background": "Kuan-Chieh Hsu is a Research Staff at Brookhaven National Laboratory (BNL), specializing in high-performance computing, performance modeling, and simulation. He received his Ph.D. in Computer Science and Engineering from the University of California, Riverside, in 2024, and his M.S. and B.S. degrees in Electrical Engineering from National Cheng Kung University (NCKU).",
-   "abstract": "Recent advances in artificial intelligence (AI) are reshaping computing and creating new opportunities across science and engineering. This talk explores AI from a computer systems perspective, highlighting the interplay between AI models, hardware, software, and advanced computing technologies.",
-   "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
-   "attempts": 0
-  },
   {
    "id": "cs-320861",
    "dept": "cs",
@@ -67,6 +48,25 @@
    "affiliation": "晶心科技(Andes) → Google",
    "background": "資工所學長，職涯路徑涵蓋實驗室、晶心科技(Andes)及Google。",
    "abstract": "分享一位 CPU 驗證工程師的工作流演變與未來猜想，探討 AI 帶來的平行工作與信任挑戰。",
+   "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
+   "attempts": 0
+  },
+  {
+   "id": "isa-321241",
+   "dept": "isa",
+   "url": "https://isa.site.nthu.edu.tw/p/406-1182-321241,r2619.php",
+   "list_title": "[2026-Dec-23] 互動設計課堂講座",
+   "posted": null,
+   "poster": null,
+   "is_talk": true,
+   "end": "",
+   "title": "互動設計課堂講座",
+   "start": "2026-12-23",
+   "location": "",
+   "speaker": "",
+   "affiliation": "",
+   "background": "",
+   "abstract": "",
    "parsed_by": "nvidia/nemotron-3.5-super-vl:free",
    "attempts": 0
   }
