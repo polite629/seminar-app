@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T19:27+08:00",
+ "updated_at": "2026-12-18T18:57+08:00",
  "sources": [
   {
    "dept": "cs",
@@ -13,25 +13,6 @@
   }
  ],
  "talks": [
-  {
-   "id": "cs-320861",
-   "dept": "cs",
-   "url": "https://dcs.site.nthu.edu.tw/p/406-1174-320861,r67.php",
-   "list_title": "12/18 (五) 16:00 Acting and Interacting Over a Distance 主講人： Myrthe Tilleman 博士候選人（挪威奧斯陸大學 University of Oslo）",
-   "posted": "2026-12-15",
-   "poster": "https://dcs.site.nthu.edu.tw/var/file/174/1174/pictures/502/m/mczh-tw1280x800_large59610_629713498499.png",
-   "is_talk": true,
-   "end": "17:00",
-   "title": "Acting and Interacting Over a Distance: Human-centred Teleoperation, Latency, and the Future of Remote Interaction",
-   "start": "2026-12-18 16:00",
-   "location": "台達館 601室",
-   "speaker": "Myrthe Tilleman",
-   "affiliation": "PhD researcher in informatics at the University of Oslo",
-   "background": "Myrthe Tilleman is a PhD researcher in informatics at the University of Oslo whose work combines AI, robotics, and neuroscience. She holds a master's degree in Human Neuroscience from the University of Turku, Finland.",
-   "abstract": "This talk explores how latency affects performance and user experience in teleoperation and presents results from user studies on embodiment and agency. It also discusses ongoing work on hiding latency by predicting operator movements using physiological signals and machine learning.",
-   "parsed_by": "google/gemma-4-31b-it:free",
-   "attempts": 0
-  },
   {
    "id": "cs-320978",
    "dept": "cs",
